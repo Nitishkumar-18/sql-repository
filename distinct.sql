@@ -1,7 +1,7 @@
 -- MySQL DISTINCT Tutorial
 -- The DISTINCT clause eliminates duplicate rows from the result set
 -- Syntax: SELECT DISTINCT column1, column2 FROM table_name;
-
+distinct treat null as unique values..
 -- Create and use the database
 CREATE DATABASE EmployeeDB;
 USE EmployeeDB;
